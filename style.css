@@ -65,6 +65,11 @@ body {
   line-height: 1.6;
 }
 
+.pubg-highlight {
+  outline: 3px solid #d97706;
+  box-shadow: 0 0 20px rgba(217, 119, 6, 0.35);
+}
+
 .top-bar {
   background-color: #f3f4f6;
   color: #4b5563;
